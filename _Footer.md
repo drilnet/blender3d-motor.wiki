@@ -8,4 +8,3 @@
 * Архиватор 7z: [https://www.7-zip.org/](https://www.7-zip.org/download.html)
 * Графический редактор Gimp: [https://www.gimp.org/](https://www.gimp.org)
 * 3D редактор Blender: [https://www.blender.org/](https://www.blender.org)
-* Язык программирования Perl: [http://www.perl.org](http://www.perl.org)
