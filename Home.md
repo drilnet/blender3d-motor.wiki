@@ -85,6 +85,6 @@
 
 ![](https://github.com/drilnet/blender3d-motor/blob/master/Motor%20(preview).gif)
 
-[Скачать архив zip](https://github.com/drilnet/blender3d-motor/archive/archive.zip)
+[Скачать репозиторий (zip)](https://github.com/drilnet/blender3d-motor/archive/archive.zip)
 <br>
-[Скачать архив tar.gz](https://github.com/drilnet/blender3d-motor/archive/archive.tar.gz)
+[Скачать репозиторий (tar.gz)](https://github.com/drilnet/blender3d-motor/archive/archive.tar.gz)
