@@ -4,4 +4,4 @@
 
 * [Подписываем цифровые фотографии.](https://github.com/drilnet/programming-perl-signature-images/wiki)
 
-* [Ожившее кино. Вектор-06Ц.](https://github.com/drilnet/vector-06c-kino/wiki)
+* [Вектор-06Ц. Ожившее кино.](https://github.com/drilnet/vector-06c-kino/wiki)
