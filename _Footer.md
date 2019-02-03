@@ -3,7 +3,7 @@
 * Графический редактор Gimp: [https://www.gimp.org/](https://www.gimp.org)
 * 3D редактор Blender: [https://www.blender.org/](https://www.blender.org)
 
-**Ещё репозитории автора:**
+**Все репозитории автора:**
 
 **Репозиторий:** [Blender 3D. Модель игральной кости (dice).](https://github.com/drilnet/blender3d-dice2)
 <br>
@@ -12,3 +12,5 @@
 **Репозиторий:** [Скрипт который подписывает цифровые фотографии.](https://github.com/drilnet/programming-perl-signature-images)
 <br>
 **Репозиторий:** [Вектор-06Ц. Ожившее кино.](https://github.com/drilnet/vector-06c-kino)
+<br>
+**Репозиторий:** [Вектор-06Ц. Конвертер графических файлов SPR в BMP.](https://github.com/drilnet/vector-06c-spr2bmp)
